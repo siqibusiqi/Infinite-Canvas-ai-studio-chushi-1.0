@@ -1,0 +1,24 @@
+{
+  "id": "d06ad90c7e6847f1942fef67873dc1d9",
+  "title": "11",
+  "icon": "🧩",
+  "created_at": 1778909518758,
+  "updated_at": 1778909529315,
+  "nodes": [
+    {
+      "id": "img_b646f5ce3b1e5_1778909526452",
+      "type": "image",
+      "x": 280,
+      "y": 212,
+      "url": "",
+      "name": "空白图片"
+    }
+  ],
+  "connections": [],
+  "viewport": {
+    "x": 0,
+    "y": 0,
+    "scale": 1
+  },
+  "logs": []
+}
